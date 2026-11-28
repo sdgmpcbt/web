@@ -1,0 +1,79 @@
+---
+layout: default
+unit: "yayasan"
+title: "Beranda"
+---
+<section class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/10 text-amber-300">
+            Yayasan Pendidikan Terpadu Terakreditasi A
+        </span>
+        <h1 class="font-heading font-extrabold text-3xl sm:text-5xl max-w-3xl leading-tight">
+            Membangun Generasi Berkarakter & Berprestasi dari Usia Dini hingga Siap Kuliah
+        </h1>
+        <p class="text-slate-300 max-w-2xl text-sm sm:text-base">
+            Satu ekosistem pendidikan berkesinambungan dari PAUD/TK, SD, SMP, hingga SMA dengan sistem akademik terpadu.
+        </p>
+    </div>
+</section>
+
+<!-- KARTU 4 UNIT JENJANG -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    {% for key in "tk,sd,smp,sma" | split: "," %}
+        {% assign u = site.data.units[key] %}
+        <a href="{{ u.url | relative_url }}" class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl border border-slate-200 transition block">
+            <span class="text-xs font-bold px-3 py-1 rounded-full {{ u.pill_bg }}">{{ u.badge }}</span>
+            <h2 class="font-heading font-bold text-lg text-slate-900 mt-4">{{ u.nama }}</h2>
+            <p class="text-xs text-slate-500 mt-1">{{ u.legal }}</p>
+            <span class="mt-4 inline-block text-xs font-bold {{ u.accent_text }}">Buka Halaman Unit &rarr;</span>
+        </a>
+    {% endfor %}
+</section>
+
+<!-- TABEL BIAYA DARI _data/biaya.yml -->
+<section id="biaya" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+    <h2 class="font-heading font-extrabold text-2xl text-slate-900 mb-4">Rincian Tarif Standar Pendidikan</h2>
+    <div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-slate-100 font-bold text-slate-700">
+                <tr>
+                    <th class="px-6 py-3.5">Unit Jenjang</th>
+                    <th class="px-6 py-3.5">Uang Pangkal</th>
+                    <th class="px-6 py-3.5">SPP Bulanan</th>
+                    <th class="px-6 py-3.5">Seragam & Buku</th>
+                    <th class="px-6 py-3.5">Kegiatan/Thn</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+                {% for b in site.data.biaya %}
+                <tr>
+                    <td class="px-6 py-4 font-bold text-slate-900">{{ b.nama }}</td>
+                    <td class="px-6 py-4 font-mono">{{ b.uang_pangkal }}</td>
+                    <td class="px-6 py-4 font-mono">{{ b.spp_bulanan }}</td>
+                    <td class="px-6 py-4 font-mono">{{ b.seragam_buku }}</td>
+                    <td class="px-6 py-4 font-mono">{{ b.kegiatan_tahunan }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- ARSIP BERITA OTOMATIS DARI _posts -->
+<section id="berita" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+    <h2 class="font-heading font-extrabold text-2xl text-slate-900 mb-6">Berita & Pengumuman Terbaru</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {% for post in site.posts limit:6 %}
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between">
+            <div>
+                <span class="text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">{{ post.unit }}</span>
+                <h3 class="font-heading font-bold text-base text-slate-900 mt-3">{{ post.title }}</h3>
+                <p class="text-xs text-slate-600 mt-2">{{ post.excerpt | strip_html | truncatewords: 22 }}</p>
+            </div>
+            <a href="{{ post.url | relative_url }}" class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-amber-600 hover:underline">
+                Baca Artikel &rarr;
+            </a>
+        </article>
+        {% endfor %}
+    </div>
+</section>
