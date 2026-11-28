@@ -18,8 +18,9 @@ title: "Beranda"
 </section>
 
 <!-- KARTU 4 UNIT JENJANG -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-    {% for key in "tk,sd,smp,sma" | split: "," %}
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    {% assign unit_keys = "tk,sd,smp,sma" | split: "," %}
+    {% for key in unit_keys %}
         {% assign u = site.data.units[key] %}
         <a href="{{ u.url | relative_url }}" class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl border border-slate-200 transition block">
             <span class="text-xs font-bold px-3 py-1 rounded-full {{ u.pill_bg }}">{{ u.badge }}</span>
