@@ -1,7 +1,7 @@
 title: "Yayasan Pendidikan Cendekia Nusantara"
 description: "Ekosistem Pendidikan Terpadu PAUD/TK, SD, SMP, dan SMA"
-baseurl: "" # Isi "/nama-repo" jika memakai URL username.github.io/nama-repo, kosongkan jika pakai custom domain
-url: "https://cendekianusantara.id"
+baseurl: "/web" # Isi "/nama-repo" jika memakai URL username.github.io/nama-repo, kosongkan jika pakai custom domain
+url: "https://sdgmpcbt.github.io"
 
 # Pengaturan URL Bersih (SEO Friendly)
 permalink: /berita/:year/:month/:day/:title/
