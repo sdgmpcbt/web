@@ -32,6 +32,8 @@ tk:
   legal: "NPSN 69845552 • Terakreditasi B (BAN-PAUD)"
   kepala: "Indrasarie Affrias, B.Acc."
   jabatan: "Kepala TK Global Mandiri Patrol"
+  kepala_foto: "/assets/images/kepala-sd.jpg"
+  sambutan: "Di usia sekolah dasar, anak-anak membutuhkan teladan nyata dan ruang aman untuk bertanya. Kami merancang pembelajaran aktif yang menumbuhkan rasa percaya diri sekaligus kerendahan hati."
   slides:
     - image: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=900&q=80"
       caption: "Sentra Bermain Edukatif & Stimulasi Motorik Anak"
@@ -53,6 +55,8 @@ sd:
   legal: "NPSN 69889012 • Terakreditasi A (BAN-S/M)"
   kepala: "Mona Affrias, S.E."
   jabatan: "Kepala SD Global Mandiri Patrol"
+  kepala_foto: "/assets/images/kepala-sd.jpg"
+  sambutan: "Di usia sekolah dasar, anak-anak membutuhkan teladan nyata dan ruang aman untuk bertanya. Kami merancang pembelajaran aktif yang menumbuhkan rasa percaya diri sekaligus kerendahan hati."
   slides:
     - image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
       caption: "Pembelajaran Aktif Berbasis Literasi & Numerasi"
@@ -79,6 +83,8 @@ smp:
   legal: "NPSN 69967532 • Terakreditasi A (BAN-S/M)"
   kepala: "Dini Sinta Dewi, M.Hum."
   jabatan: "Kepala SMP Global Mandiri Patrol"
+  kepala_foto: "/assets/images/kepala-sd.jpg"
+  sambutan: "Di usia sekolah dasar, anak-anak membutuhkan teladan nyata dan ruang aman untuk bertanya. Kami merancang pembelajaran aktif yang menumbuhkan rasa percaya diri sekaligus kerendahan hati."
   slides:
     - image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"
       caption: "Pembinaan Akademik & Klinik Olimpiade Sains (OSN)"
@@ -100,6 +106,8 @@ sma:
   legal: "NPSN 70056496 • Terakreditasi A (BAN-S/M)"
   kepala: "Adi Arnas, S.E."
   jabatan: "Kepala SMA Global Mandiri Patrol"
+  kepala_foto: "/assets/images/kepala-sd.jpg"
+  sambutan: "Di usia sekolah dasar, anak-anak membutuhkan teladan nyata dan ruang aman untuk bertanya. Kami merancang pembelajaran aktif yang menumbuhkan rasa percaya diri sekaligus kerendahan hati."
   slides:
     - image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
       caption: "Bimbingan Studi Lanjut PTN & Universitas Luar Negeri"
