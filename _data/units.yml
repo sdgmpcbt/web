@@ -91,7 +91,7 @@ sma:
   kode: "sma"
   nama: "SMA Global Mandiri Patrol"
   badge: "Unit SMA"
-  domain: "sma.cendekianusantara.id"
+  domain: "gmspatrol.sch.id"
   url: "/sma/"
   accent_bg: "bg-indigo-600"
   accent_text: "text-indigo-600"
