@@ -1,10 +1,10 @@
-  ---
+---
   layout: unit
   unit: "sd"
   title: "Kurikulum SD Cendekia Nusantara"
   hero_title: "Struktur Kurikulum, Program Bilingual & Jadwal Harian SD"
   hero_desc: "Memadukan capaian Kurikulum Nasional dengan penguatan literasi, numerasi logis, dan pembiasaan adab."
-  ---
+---
 
   ### Struktur Pembelajaran SD Cendekia
   * **Kelas Rendah (Kelas 1–3):** Fokus kelancaran membaca pemahaman, berhitung konkret, dan kemandirian.
