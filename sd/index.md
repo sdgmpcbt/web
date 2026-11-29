@@ -1,7 +1,7 @@
 ---
 layout: unit
 unit: "sd"
-title: "SD Cendekia Nusantara"
+title: "SD Global Mandiri Patrol"
 hero_title: "Menumbuhkan Karakter Mulia, Literasi Kuat & Rasa Ingin Tahu Sejak Dini"
 hero_desc: "Membangun fondasi akademik yang kokoh melalui pembelajaran aktif berbasis proyek dan pembiasaan adab harian."
 ---
