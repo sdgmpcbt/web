@@ -60,6 +60,11 @@ sd:
       caption: "Eksperimen Sains & Proyek Kreatif Siswa SD"
     - image: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80"
       caption: "Pembiasaan Karakter Mulia & Kerja Sama Kelompok"
+  subpages:
+    - title: "Profil SD"
+      url: "/sd/"
+    - title: "Kurikulum & Jadwal"
+      url: "/sd/kurikulum/"
 
 smp:
   kode: "smp"
