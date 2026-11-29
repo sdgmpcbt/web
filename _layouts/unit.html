@@ -41,10 +41,22 @@ layout: default
     </div>
 
     <aside class="lg:col-span-4 space-y-6">
-        <div class="bg-white rounded-2xl border border-slate-200 p-6">
-            <span class="text-xs font-bold uppercase {{ u.accent_text }}">Pimpinan Unit</span>
-            <h3 class="font-heading font-bold text-lg text-slate-900 mt-1">{{ u.kepala }}</h3>
-            <p class="text-xs text-slate-500">{{ u.jabatan }}</p>
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+            <div class="flex items-center gap-3.5">
+                <img src="{{ u.kepala_foto | default: 'https://placehold.co/120x120/0f172a/ffffff?text=KS' | relative_url }}"
+                     alt="{{ u.kepala }}"
+                     class="w-14 h-14 rounded-full object-cover border-2 border-slate-200 shrink-0">
+                <div>
+                    <span class="text-[11px] font-bold uppercase {{ u.accent_text }}">Sambutan Pimpinan</span>
+                    <h3 class="font-heading font-bold text-base text-slate-900 leading-snug">{{ u.kepala }}</h3>
+                    <p class="text-xs text-slate-500">{{ u.jabatan }}</p>
+                </div>
+            </div>
+            {% if u.sambutan %}
+            <blockquote class="text-xs sm:text-sm text-slate-600 italic leading-relaxed border-l-4 border-amber-400 pl-3.5 py-0.5">
+                "{{ u.sambutan }}"
+            </blockquote>
+            {% endif %}
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200 p-6">
