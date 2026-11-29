@@ -38,6 +38,26 @@ layout: default
         <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
             {{ content }}
         </div>
+
+        {% if u.video_id and u.video_id != "" %}
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 mt-6 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider {{ u.accent_text }}">
+                <i class="fa-brands fa-youtube mr-1"></i> Video Profil Unit
+            </span>
+            <h3 class="font-heading font-extrabold text-xl text-slate-900">
+                {{ u.video_title | default: "Video Profil Sekolah" }}
+            </h3>
+            <div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-md bg-slate-900 mt-3">
+                <iframe class="absolute inset-0 w-full h-full"
+                    src="https://www.youtube.com/embed/{{ u.video_id }}"
+                    title="{{ u.video_title }}"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+        {% endif %}
     </div>
 
     <aside class="lg:col-span-4 space-y-6">
