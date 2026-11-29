@@ -1,15 +1,15 @@
 yayasan:
   kode: "yayasan"
-  nama: "Cendekia Nusantara"
+  nama: "Yayasan Pendidikan Mitra Buana Patrol"
   badge: "Portal Yayasan"
-  domain: "cendekianusantara.id"
+  domain: "gmspatrol.sch.id"
   url: "/"
   accent_bg: "bg-slate-900"
   accent_text: "text-amber-600"
   pill_bg: "bg-amber-100 text-amber-900"
   hero_gradient: "from-slate-950 via-slate-900 to-slate-800"
   legal: "SK Kemenkumham AHU-001482.AH.01.04 • Akreditasi Unggul"
-  kepala: "Dr. H. Ahmad Fauzan, M.Pd."
+  kepala: "H. Emon Radiman, M.Si."
   jabatan: "Ketua Pengurus Yayasan"
   slides:
     - image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80"
