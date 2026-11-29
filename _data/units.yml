@@ -8,7 +8,7 @@ yayasan:
   accent_text: "text-amber-600"
   pill_bg: "bg-amber-100 text-amber-900"
   hero_gradient: "from-slate-950 via-slate-900 to-slate-800"
-  legal: "SK Kemenkumham AHU-001482.AH.01.04 • Akreditasi Unggul"
+  legal: "SK Kemenkumham AHU-001482.AH.01.04"
   kepala: "H. Emon Radiman, M.Si."
   jabatan: "Ketua Pengurus Yayasan"
   slides:
@@ -29,7 +29,7 @@ tk:
   accent_text: "text-orange-600"
   pill_bg: "bg-orange-100 text-orange-900"
   hero_gradient: "from-orange-600 via-amber-500 to-yellow-500"
-  legal: "NPSN 20198811 • Terakreditasi A (BAN-PAUD)"
+  legal: "NPSN 69845552 • Terakreditasi B (BAN-PAUD)"
   kepala: "Indrasarie Affrias, B.Acc."
   jabatan: "Kepala Unit TK"
   slides:
@@ -50,7 +50,7 @@ sd:
   accent_text: "text-emerald-600"
   pill_bg: "bg-emerald-100 text-emerald-900"
   hero_gradient: "from-emerald-800 via-emerald-700 to-teal-600"
-  legal: "NPSN 20198822 • Terakreditasi A (BAN-S/M)"
+  legal: "NPSN 69889012 • Terakreditasi A (BAN-S/M)"
   kepala: "Mona Affrias, S.E."
   jabatan: "Kepala SD Global Mandiri Patrol"
   slides:
@@ -68,17 +68,17 @@ sd:
 
 smp:
   kode: "smp"
-  nama: "SMP Cendekia Nusantara"
+  nama: "SMP Global Mandiri Patrol"
   badge: "Unit SMP"
-  domain: "smp.cendekianusantara.id"
+  domain: "gmspatrol.sch.id"
   url: "/smp/"
   accent_bg: "bg-sky-600"
   accent_text: "text-sky-600"
   pill_bg: "bg-sky-100 text-sky-900"
   hero_gradient: "from-sky-900 via-blue-800 to-cyan-700"
-  legal: "NPSN 20198833 • Terakreditasi A (BAN-S/M)"
-  kepala: "Hendra Wijaya, S.Si., M.Pd."
-  jabatan: "Kepala SMP Cendekia Nusantara"
+  legal: "NPSN 69967532 • Terakreditasi A (BAN-S/M)"
+  kepala: "Dini Sinta Dewi, M.Hum."
+  jabatan: "Kepala SMP Global Mandiri Patrol"
   slides:
     - image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"
       caption: "Pembinaan Akademik & Klinik Olimpiade Sains (OSN)"
@@ -89,7 +89,7 @@ smp:
 
 sma:
   kode: "sma"
-  nama: "SMA Cendekia Nusantara"
+  nama: "SMA Global Mandiri Patrol"
   badge: "Unit SMA"
   domain: "sma.cendekianusantara.id"
   url: "/sma/"
@@ -97,9 +97,9 @@ sma:
   accent_text: "text-indigo-600"
   pill_bg: "bg-indigo-100 text-indigo-900"
   hero_gradient: "from-indigo-950 via-indigo-900 to-blue-900"
-  legal: "NPSN 20198844 • Terakreditasi A (BAN-S/M)"
-  kepala: "Drs. Wahyu Hidayat, M.Si."
-  jabatan: "Kepala SMA Cendekia Nusantara"
+  legal: "NPSN 70056496 • Terakreditasi A (BAN-S/M)"
+  kepala: "Adi Arnas, S.E."
+  jabatan: "Kepala SMA Global Mandiri Patrol"
   slides:
     - image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
       caption: "Bimbingan Studi Lanjut PTN & Universitas Luar Negeri"
