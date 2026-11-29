@@ -1,4 +1,4 @@
----
+  ---
   layout: unit
   unit: "sd"
   title: "Kurikulum SD Cendekia Nusantara"
