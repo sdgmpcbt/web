@@ -48,6 +48,11 @@ layout: default
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200 p-6">
+            <span class="text-xs font-bold uppercase {{ u.accent_text }}">Sambutan</span>
+            <p class="text-xs text-slate-500">{{ u.sambutan }}</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
             <h3 class="font-heading font-bold text-base text-slate-900 mb-3">Berita {{ u.badge }}</h3>
             <ul class="space-y-3 text-xs">
                 {% for post in site.posts %}
