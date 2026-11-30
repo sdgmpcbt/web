@@ -9,8 +9,6 @@
 ### Visi
 > "Terwujudnya siswa berwawasan global yang unggul, kreatif, dan mandiri mengabdi kepada kepentingan bangsa berdasarkan pancasila."
 
----
-
 ### Misi
 1. Mengembangkan sistem pendidikan dan pembelajaran yang berorientasi pada pembangunan nasional.
 2. Mengembangkan lulusan yang bertakwa, berintelektual tinggi, dan berakhlak mulia.
@@ -18,8 +16,6 @@
 4. Mengembangkan proses pembelajaran berbasis IT yang inovatif dan bermakna di lingkungan sekolah sebagai sarana pengembangan segenap potensi peserta didik.
 5. Menyiapkan lingkungan pendidikan yang menyenangkan dan menantang yang mendukung proses pembelajaran yang bermutu dan berwawasan nasional.
 6. Menjalin kemitraan strategis dengan institusi internal maupun eksternal untuk mencapai visi sekolah.
-
----
 
 ### Tujuan SD Global Mandiri Patrol
 Tujuan operasional dalam jangka waktu 1 (satu) tahun ajaran di SD Global Mandiri Patrol adalah sebagai berikut:
