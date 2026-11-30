@@ -8,6 +8,10 @@ hero_desc: "Membangun fondasi akademik yang kokoh melalui pembelajaran aktif ber
 
 ### 7 Program Unggulan SD Global Mandiri Patrol 
 
-1. **Pembiasaan Karakter & Adab:** Penanaman kedisiplinan, kejujuran, empati, dan ibadah harian secara konsisten.
-2. **Literasi, Numerasi & Sains Aktif:** Pembelajaran berbasis eksperimen agar anak memahami konsep secara mendalam.
-3. **20+ Pilihan Ekstrakurikuler:** Robotik junior, pramuka, renang, panahan, seni musik, dan tari tradisional.
+1. Islamic Studies
+2. English Program
+3. Academic Excellence
+4. Interpersonal Skill
+5. Overseas/ Field Trip
+6. Super Camp
+7. Student Individual Service
