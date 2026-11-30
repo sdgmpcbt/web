@@ -71,6 +71,8 @@ sd:
       url: "/sd/"
     - title: "Kurikulum & Jadwal"
       url: "/sd/kurikulum/"
+    - title: "Visi, Misi, dan Tujuan"
+      url: "/sd/visi/"
 
 smp:
   kode: "smp"
