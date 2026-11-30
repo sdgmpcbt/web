@@ -6,12 +6,15 @@ hero_title: "Menumbuhkan Karakter Mulia, Literasi Kuat & Rasa Ingin Tahu Sejak D
 hero_desc: "Membangun fondasi akademik yang kokoh melalui pembelajaran aktif berbasis proyek dan pembiasaan adab harian."
 ---
 
-### 7 Program Unggulan SD Global Mandiri Patrol 
+### Program Unggulan dan Fasilitas
 
-1. Islamic Studies
-2. English Program
-3. Academic Excellence
-4. Interpersonal Skill
-5. Overseas/ Field Trip
-6. Super Camp
-7. Student Individual Service
+| Program | Fasilitas |
+| :--- | :--- |
+| Islamic Studies | Ruangan ber-AC |
+| English Program | Masjid |
+| Academic Excellence | Lapangan Olahraga |
+| Interpersonal Skill | Ruang Serbaguna |
+| Overseas/ Field Trip | Jemputan |
+| Super Camp | Wi-fi |
+| Student Individual Service | Katering |
+| | Asrama |
