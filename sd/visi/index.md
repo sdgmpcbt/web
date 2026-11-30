@@ -6,16 +6,16 @@
   hero_desc: "Mengembangkan potensi peserta didik secara seimbang melalui olah pikir, olah hati, olah rasa, dan olah raga untuk mencetak lulusan yang bertakwa, berintelektual tinggi, serta berakhlak mulia."
 ---
 
-# VISI, MISI, DAN TUJUAN SD GLOBAL MANDIRI PATROL
+# VISI, MISI, DAN TUJUAN
 
 ---
 
-## 1. Visi
+## Visi
 > **"Terwujudnya siswa berwawasan global yang unggul, kreatif, dan mandiri mengabdi kepada kepentingan bangsa berdasarkan pancasila."**
 
 ---
 
-## 2. Misi
+## Misi
 1. **Mengembangkan sistem pendidikan** dan pembelajaran yang berorientasi pada pembangunan nasional.
 2. **Mengembangkan lulusan** yang bertakwa, berintelektual tinggi, dan berakhlak mulia.
 3. **Mengembangkan kompetensi pendidik** dan tenaga kependidikan yang bermutu serta profesional dalam melaksanakan tugas dan profesinya.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Tujuan SD Global Mandiri Patrol
+## Tujuan SD Global Mandiri Patrol
 Tujuan operasional dalam jangka waktu 1 (satu) tahun ajaran di SD Global Mandiri Patrol adalah sebagai berikut:
 
 * **Penguatan Karakter & Nilai Pancasila**: Dalam waktu 1 (satu) tahun, **90% peserta didik** mampu menunjukkan sikap bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, serta mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari di lingkungan sekolah, keluarga, dan masyarakat, yang diukur melalui observasi sikap, jurnal refleksi, dan laporan perkembangan karakter.
