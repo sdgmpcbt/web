@@ -6,25 +6,25 @@
   hero_desc: "Mengembangkan potensi peserta didik secara seimbang melalui olah pikir, olah hati, olah rasa, dan olah raga untuk mencetak lulusan yang bertakwa, berintelektual tinggi, serta berakhlak mulia."
 ---
 
-## Visi
-> **"Terwujudnya siswa berwawasan global yang unggul, kreatif, dan mandiri mengabdi kepada kepentingan bangsa berdasarkan pancasila."**
+### Visi
+> "Terwujudnya siswa berwawasan global yang unggul, kreatif, dan mandiri mengabdi kepada kepentingan bangsa berdasarkan pancasila."
 
 ---
 
-## Misi
-1. **Mengembangkan sistem pendidikan** dan pembelajaran yang berorientasi pada pembangunan nasional.
-2. **Mengembangkan lulusan** yang bertakwa, berintelektual tinggi, dan berakhlak mulia.
-3. **Mengembangkan kompetensi pendidik** dan tenaga kependidikan yang bermutu serta profesional dalam melaksanakan tugas dan profesinya.
-4. **Mengembangkan proses pembelajaran berbasis IT** yang inovatif dan bermakna di lingkungan sekolah sebagai sarana pengembangan segenap potensi peserta didik.
-5. **Menyiapkan lingkungan pendidikan** yang menyenangkan dan menantang yang mendukung proses pembelajaran yang bermutu dan berwawasan nasional.
-6. **Menjalin kemitraan strategis** dengan institusi internal maupun eksternal untuk mencapai visi sekolah.
+### Misi
+1. Mengembangkan sistem pendidikan dan pembelajaran yang berorientasi pada pembangunan nasional.
+2. Mengembangkan lulusan yang bertakwa, berintelektual tinggi, dan berakhlak mulia.
+3. Mengembangkan kompetensi pendidik dan tenaga kependidikan yang bermutu serta profesional dalam melaksanakan tugas dan profesinya.
+4. Mengembangkan proses pembelajaran berbasis IT yang inovatif dan bermakna di lingkungan sekolah sebagai sarana pengembangan segenap potensi peserta didik.
+5. Menyiapkan lingkungan pendidikan yang menyenangkan dan menantang yang mendukung proses pembelajaran yang bermutu dan berwawasan nasional.
+6. Menjalin kemitraan strategis dengan institusi internal maupun eksternal untuk mencapai visi sekolah.
 
 ---
 
-## Tujuan SD Global Mandiri Patrol
+### Tujuan SD Global Mandiri Patrol
 Tujuan operasional dalam jangka waktu 1 (satu) tahun ajaran di SD Global Mandiri Patrol adalah sebagai berikut:
 
-* **Penguatan Karakter & Nilai Pancasila**: Dalam waktu 1 (satu) tahun, **90% peserta didik** mampu menunjukkan sikap bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, serta mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari di lingkungan sekolah, keluarga, dan masyarakat, yang diukur melalui observasi sikap, jurnal refleksi, dan laporan perkembangan karakter.
-* **Prestasi Akademik & Nonakademik**: Dalam waktu 1 (satu) tahun, **85% peserta didik** mampu menunjukkan prestasi akademik dan nonakademik sesuai potensi yang dimiliki melalui pembelajaran yang bermakna, inovatif, dan berorientasi pada peningkatan kompetensi abad ke-21, yang diukur melalui hasil asesmen, portofolio, dan capaian prestasi peserta didik.
-* **Kreativitas Berbasis Teknologi**: Dalam waktu 1 (satu) tahun, **80% peserta didik** mampu menghasilkan karya kreatif dan inovatif dengan memanfaatkan teknologi informasi sebagai bagian dari proses pembelajaran, yang diukur melalui hasil proyek, portofolio digital, dan rubrik penilaian.
-* **Kemandirian & Berdaya Saing Global**: Dalam waktu 1 (satu) tahun, **85% peserta didik** mampu menunjukkan sikap mandiri, bertanggung jawab, mampu bekerja sama, serta memiliki wawasan kebangsaan dan kepedulian terhadap lingkungan sebagai bekal menjadi warga negara yang berdaya saing global berdasarkan nilai-nilai Pancasila, yang diukur melalui observasi, penilaian proyek, dan dokumentasi kegiatan sekolah.
+- **Penguatan Karakter & Nilai Pancasila**: Dalam waktu 1 (satu) tahun, **90% peserta didik** mampu menunjukkan sikap bertakwa kepada Tuhan Yang Maha Esa, berakhlak mulia, serta mengamalkan nilai-nilai Pancasila dalam kehidupan sehari-hari di lingkungan sekolah, keluarga, dan masyarakat, yang diukur melalui observasi sikap, jurnal refleksi, dan laporan perkembangan karakter.
+- **Prestasi Akademik & Nonakademik**: Dalam waktu 1 (satu) tahun, **85% peserta didik** mampu menunjukkan prestasi akademik dan nonakademik sesuai potensi yang dimiliki melalui pembelajaran yang bermakna, inovatif, dan berorientasi pada peningkatan kompetensi abad ke-21, yang diukur melalui hasil asesmen, portofolio, dan capaian prestasi peserta didik.
+- **Kreativitas Berbasis Teknologi**: Dalam waktu 1 (satu) tahun, **80% peserta didik** mampu menghasilkan karya kreatif dan inovatif dengan memanfaatkan teknologi informasi sebagai bagian dari proses pembelajaran, yang diukur melalui hasil proyek, portofolio digital, dan rubrik penilaian.
+- **Kemandirian & Berdaya Saing Global**: Dalam waktu 1 (satu) tahun, **85% peserta didik** mampu menunjukkan sikap mandiri, bertanggung jawab, mampu bekerja sama, serta memiliki wawasan kebangsaan dan kepedulian terhadap lingkungan sebagai bekal menjadi warga negara yang berdaya saing global berdasarkan nilai-nilai Pancasila, yang diukur melalui observasi, penilaian proyek, dan dokumentasi kegiatan sekolah.
