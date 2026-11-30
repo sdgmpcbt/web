@@ -1,3 +1,11 @@
+---
+  layout: unit
+  unit: "sd"
+  title: "Visi, Misi, dan Tujuan"
+  hero_title: "Pendidikan Holistik Berbasis Nilai Keagamaan dan Teknologi Masa Depan"
+  hero_desc: "Mengembangkan potensi peserta didik secara seimbang melalui olah pikir, olah hati, olah rasa, dan olah raga untuk mencetak lulusan yang bertakwa, berintelektual tinggi, serta berakhlak mulia."
+---
+
 # VISI, MISI, DAN TUJUAN SD GLOBAL MANDIRI PATROL
 
 ---
