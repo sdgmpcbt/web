@@ -1,6 +1,7 @@
 yayasan:
   kode: "yayasan"
   nama: "Yayasan Pendidikan Mitra Buana Patrol"
+  logo: "/assets/images/logo-unit.png"
   badge: "Portal Yayasan"
   domain: "gmspatrol.sch.id"
   url: "/"
@@ -22,6 +23,7 @@ yayasan:
 tk:
   kode: "tk"
   nama: "TK Global Mandiri Patrol"
+  logo: "/assets/images/logo-unit.png"
   badge: "Unit TK"
   domain: "gmspatrol.sch.id"
   url: "/tk/"
@@ -45,6 +47,7 @@ tk:
 sd:
   kode: "sd"
   nama: "SD Global Mandiri Patrol"
+  logo: "/assets/images/logo-unit.png"
   badge: "Unit SD"
   domain: "gmspatrol.sch.id"
   url: "/sd/"
@@ -77,6 +80,7 @@ sd:
 smp:
   kode: "smp"
   nama: "SMP Global Mandiri Patrol"
+  logo: "/assets/images/logo-unit.png"
   badge: "Unit SMP"
   domain: "gmspatrol.sch.id"
   url: "/smp/"
@@ -100,6 +104,7 @@ smp:
 sma:
   kode: "sma"
   nama: "SMA Global Mandiri Patrol"
+  logo: "/assets/images/logo-unit.png"
   badge: "Unit SMA"
   domain: "gmspatrol.sch.id"
   url: "/sma/"
