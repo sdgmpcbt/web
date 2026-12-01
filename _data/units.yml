@@ -1,7 +1,7 @@
 yayasan:
   kode: "yayasan"
   nama: "Yayasan Pendidikan Mitra Buana Patrol"
-  logo: "/assets/images/logo-unit.png"
+  logo: "/assets/images/logo-yayasan.png"
   badge: "Portal Yayasan"
   domain: "gmspatrol.sch.id"
   url: "/"
