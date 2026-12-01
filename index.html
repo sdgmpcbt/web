@@ -30,7 +30,16 @@ title: "Beranda"
     {% for key in unit_keys %}
         {% assign u = site.data.units[key] %}
         <a href="{{ u.url | relative_url }}" class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl border border-slate-200 transition block">
-            <span class="text-xs font-bold px-3 py-1 rounded-full {{ u.pill_bg }}">{{ u.badge }}</span>
+            <!-- SISIPKAN LOGO & BADGE DI BARIS INI -->
+            <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold px-3 py-1 rounded-full {{ u.pill_bg }}">{{ u.badge }}</span>
+                {% if u.logo and u.logo != "" %}
+                    <img src="{{ u.logo | relative_url }}"
+                         alt="Logo {{ u.nama }}"
+                         class="w-10 h-10 rounded-xl object-contain bg-white border border-slate-200 p-1 shadow-xs">
+                {% endif %}
+            </div>
+            <!-- BATAS SISIPAN LOGO -->
             <h2 class="font-heading font-bold text-lg text-slate-900 mt-4">{{ u.nama }}</h2>
             <p class="text-xs text-slate-500 mt-1">{{ u.legal }}</p>
             <span class="mt-4 inline-block text-xs font-bold {{ u.accent_text }}">Buka Halaman Unit &rarr;</span>
