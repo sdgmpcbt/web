@@ -137,9 +137,15 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
             <a href="{{ active_unit.url | relative_url }}" class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl {{ active_unit.accent_bg }} text-white flex items-center justify-center font-bold">
+                {% if active_unit.logo and active_unit.logo != "" %}
+                    <img src="{{ active_unit.logo | relative_url }}"
+                     alt="Logo {{ active_unit.nama }}"
+                     class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-contain bg-white border border-slate-200 p-1 shadow-xs">
+                {% else %}
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl {{ active_unit.accent_bg }} text-white flex items-center justify-center font-bold">
                     <i class="fa-solid fa-landmark"></i>
                 </div>
+                {% endif %}
                 <div>
                     <span class="font-heading font-extrabold text-base sm:text-lg text-slate-900">{{ active_unit.nama }}</span>
                     <p class="text-xs text-slate-500">{{ active_unit.legal }}</p>
