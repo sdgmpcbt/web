@@ -61,12 +61,12 @@ sd:
   kepala_foto: "/assets/images/kepala-sd.png"
   sambutan: "Assalamu’alaikum Warahmatullahi Wabarakatuh, Selamat datang di SD Global Mandiri Patrol. Sebagai lembaga pendidikan berakreditasi A, kami berkomitmen menghadirkan layanan pendidikan holistik berbasis Pembelajaran Mendalam (Deep Learning) yang Berkesadaran, Bermakna, dan Menggembirakan (Mindful, Meaningful, & Joyful). Melalui integrasi Studi Islam & Tahfidz Al-Qur'an, English Program, pembelajaran Koding & AI, serta penanaman karakter unggulan, kami siap mendampingi setiap anak tumbuh menjadi generasi yang berwawasan global, cerdas, dan berakhlak mulia. Mari bersama-sama bersinergi mewujudkan masa depan terbaik bagi putra-putri kita. Wassalamu’alaikum Warahmatullahi Wabarakatuh."
   slides:
-    - image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
-      caption: "Pembelajaran Aktif Berbasis Literasi & Numerasi"
-    - image: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80"
-      caption: "Eksperimen Sains & Proyek Kreatif Siswa SD"
-    - image: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80"
-      caption: "Pembiasaan Karakter Mulia & Kerja Sama Kelompok"
+    - image: "/assets/images/guru.jpg"
+      caption: "Teachers of Global Mandiri Elementary School"
+    - image: "/assets/images/students.jpg"
+      caption: "Students of Global Mandiri Elementary School"
+    - image: "/assets/images/juara.jpg"
+      caption: "The Champions"
   video_id: "f1vpu2R3s3I"
   video_title: "Mengenal Lebih Dekat SD Global Mandiri Patrol"
   subpages:
