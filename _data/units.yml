@@ -47,6 +47,7 @@ tk:
 sd:
   kode: "sd"
   nama: "SD Global Mandiri Patrol"
+  lms_url: "https://sdgmpcbt.github.io/mpi/sdgmp-smartcbt"
   logo: "/assets/images/logo-unit.png"
   badge: "Unit SD"
   domain: "gmspatrol.sch.id"
@@ -60,7 +61,6 @@ sd:
   jabatan: "Kepala SD Global Mandiri Patrol"
   kepala_foto: "/assets/images/kepala-sd.png"
   sambutan: "Assalamu’alaikum Warahmatullahi Wabarakatuh, Selamat datang di SD Global Mandiri Patrol. Sebagai lembaga pendidikan berakreditasi A, kami berkomitmen menghadirkan layanan pendidikan holistik berbasis Pembelajaran Mendalam (Deep Learning) yang Berkesadaran, Bermakna, dan Menggembirakan (Mindful, Meaningful, & Joyful). Melalui integrasi Studi Islam & Tahfidz Al-Qur'an, English Program, pembelajaran Koding & AI, serta penanaman karakter unggulan, kami siap mendampingi setiap anak tumbuh menjadi generasi yang berwawasan global, cerdas, dan berakhlak mulia. Mari bersama-sama bersinergi mewujudkan masa depan terbaik bagi putra-putri kita. Wassalamu’alaikum Warahmatullahi Wabarakatuh."
-  lms_url: "https://sdgmpcbt.github.io/mpi/sdgmp-smartcbt"
   slides:
     - image: "/assets/images/guru.jpg"
       caption: "Teachers of Global Mandiri Elementary School"
