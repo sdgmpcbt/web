@@ -79,6 +79,26 @@ layout: default
             {% endif %}
         </div>
 
+        <!-- TAMBAHKAN KARTU LMS KHUSUS UNIT DI SINI -->
+        <div class="bg-slate-900 text-white rounded-2xl p-6 space-y-3 shadow-md">
+            <div class="flex items-center justify-between">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">
+                    <i class="fa-solid fa-laptop-code mr-1"></i> E-Learning &amp; Media Interaktif
+                </span>
+                <span class="text-[10px] font-mono bg-white/10 px-2 py-0.5 rounded">{{ u.badge }}</span>
+            </div>
+            <h3 class="font-heading font-bold text-base">LMS {{ u.nama }}</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+                Akses modul materi, simulasi pembelajaran interaktif, tugas harian, dan kuis daring siswa.
+            </p>
+            <a href="{{ u.lms_url }}" target="_blank" rel="noopener"
+               class="w-full py-2.5 px-4 rounded-xl {{ u.accent_bg }} hover:opacity-95 text-white font-bold text-xs flex items-center justify-center gap-2 transition">
+                <span>Masuk Ruang Belajar {{ u.badge }}</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+        <!-- BATAS KARTU LMS -->
+
         <div class="bg-white rounded-2xl border border-slate-200 p-6">
             <h3 class="font-heading font-bold text-base text-slate-900 mb-3">Berita {{ u.badge }}</h3>
             <ul class="space-y-3 text-xs">
