@@ -128,6 +128,10 @@
                     <span class="font-mono text-[11px] text-amber-300 bg-slate-900 px-2.5 py-0.5 rounded-full border border-slate-700">
                         {{ active_unit.domain }}
                     </span>
+                    <a href="{{ active_unit.lms_url | default: 'https://sdgmpcbt.github.io/mpi/sdgmp-smartcbt' }}" target="_blank"
+                       class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-3 py-1 rounded flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-laptop-file"></i> LMS
+                    </a>
                     <a href="https://wa.me/6281200008899?text=Halo%20Humas%20Cendekia,%20saya%20ingin%20informasi%20SIAKAD%20%26%20PPDB" target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3 py-1 rounded">
                         Hubungi Humas
                     </a>
