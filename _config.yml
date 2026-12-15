@@ -1,7 +1,7 @@
 title: "Yayasan Pendidikan Mitra Buana Patrol"
 description: "Ekosistem Pendidikan Terpadu PAUD/TK, SD, SMP, dan SMA"
-baseurl: "/web" 
-url: "https://sdgmpcbt.github.io"
+baseurl: "" 
+url: "https://globalmandiripatrol.sch.id"
 
 permalink: /berita/:year/:month/:day/:title/
 markdown: kramdown
