@@ -12,6 +12,13 @@ layout: default
         <h1 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 leading-snug mb-6">
             {{ page.title }}
         </h1>
+        <!-- GAMBAR UTAMA ARTIKEL -->
+        {% if page.image and page.image != "" %}
+        <img src="{{ page.image | relative_url }}"
+             alt="{{ page.title }}"
+             class="w-full max-h-96 object-cover rounded-2xl mb-6 border border-slate-200">
+        {% endif %}
+        <!-- BATAS GAMBAR UTAMA -->
         <div class="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed markdown-content">
             {{ content }}
         </div>
