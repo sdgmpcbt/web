@@ -9,7 +9,7 @@ summary: "Gemilang di Akademik dan Non-Akademik, Siswa Sekolah Global Mandiri Bo
 
 # Banjir Prestasi! Sekolah Global Mandiri Sukses Raih 574 Penghargaan Sepanjang Tahun 2026
 
-![Kegiatan Penyerahan Prestasi Siswa SD Global Mandiri Tahun 2026](/assets/images/penyerahan-prestasi-2026.JPG)
+![Kegiatan Penyerahan Prestasi Siswa SD Global Mandiri Tahun 2026](/assets/images/penyerahan-prestasi-siswa.JPG)
 *Suasana kegiatan penyerahan penghargaan bagi siswa berprestasi di lingkungan Sekolah Global Mandiri pada Selasa (15/12/2026).*
 
 **PATROL, INDRAMAYU** – SD Global Mandiri menggelar acara penyerahan apresiasi prestasi siswa pada Selasa, 15 Desember 2026. Kegiatan ini menjadi momen puncak perayaan atas pencapaian luar biasa para peserta didik yang sukses mengumpulkan total **574 prestasi** sepanjang tahun 2026, baik di bidang akademik maupun non-akademik.
