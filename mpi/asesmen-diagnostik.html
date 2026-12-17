@@ -52,6 +52,17 @@ h3{margin:0 0 12px;font-size:19px}
 .opsi input{margin-top:3px;width:18px;height:18px;accent-color:#2563eb}
 textarea.field{min-height:110px;resize:vertical}
 .error{background:#fef0f0;color:#b91c1c;border-radius:12px;padding:12px 14px;font-weight:700;font-size:14px;margin-top:16px}
+#selesai h3{text-align:left}
+.hasilgaya{border-radius:14px;padding:16px;margin-top:16px;text-align:left}
+.gayanama{font-size:28px;font-weight:800;line-height:1.2}
+.skorbaris{display:flex;align-items:center;gap:12px;margin-top:10px;text-align:left}
+.skorlabel{width:96px;min-width:96px;font-weight:700;font-size:14px}
+.skortrek{flex:1;height:14px;background:#eef3f7;border-radius:999px;overflow:hidden;display:block}
+.skorisi{display:block;height:100%;border-radius:999px}
+.rekapbaris{text-align:left;border-bottom:1px solid #eef3f7;padding:10px 0;overflow-wrap:anywhere}
+.rekaplabel{font-size:13px;font-weight:700;color:#66758a}
+.rekomendasi{text-align:left;line-height:1.6;padding-left:20px;margin:0;overflow-wrap:anywhere}
+.rekomendasi li{margin-top:6px}
 .rowbetween{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0}
 @media(min-width:720px){.stats{grid-template-columns:repeat(5,1fr)}}
@@ -94,10 +105,8 @@ td{padding:12px;border-bottom:1px solid #dce6ef;font-size:13px;vertical-align:to
     <p id="error" class="error" hidden></p>
     <button type="button" class="btn btn-green full" id="kirimBtn" onclick="kirim()">Kirim Jawaban</button>
   </div>
-  <div id="selesai" class="card pad center" hidden>
-    <span class="pill pill-green">Selesai</span>
-    <h2 style="margin-top:12px">Jawaban terkirim. Terima kasih.</h2>
-    <button type="button" class="btn btn-blue" style="margin-top:14px" onclick="isiLagi()">Isi untuk Siswa Lain</button>
+  <div id="selesai" class="card pad" hidden>
+    <div id="hasil"></div>
   </div>
 </section>
 <section id="guruView" hidden>
@@ -118,6 +127,10 @@ td{padding:12px;border-bottom:1px solid #dce6ef;font-size:13px;vertical-align:to
 var QA = [{"n":1,"section":"Bagian A: Gaya Belajar (VAK)","text":"Saat ananda melihat buku cerita baru, hal pertama yang menarik perhatiannya adalah...","opts":["Gambar dan warna-warna di dalamnya.","Cerita yang dibacakan dengan suara ekspresif oleh orang tua.","Melipat, menunjuk, atau menirukan gerakan tokoh dalam buku."],"type":"radio"},{"n":2,"section":"Bagian A: Gaya Belajar (VAK)","text":"Ketika diberi instruksi melakukan sesuatu di rumah, ananda paling cepat paham jika...","opts":["Diberi contoh langsung atau ditunjukkan gambarnya.","Dijelaskan secara lisan langkah demi langkah.","Langsung diajak mempraktikkannya bersama-sama."],"type":"radio"},{"n":3,"section":"Bagian A: Gaya Belajar (VAK)","text":"Saat sedang bercerita tentang kegiatannya di sekolah, ananda cenderung...","opts":["Menceritakan detail benda atau warna yang ia lihat.","Bercerita dengan intonasi suara yang bersemangat dan panjang lebar.","Bercerita sambil banyak menggerakkan tangan atau memperagakan kejadiannya."],"type":"radio"},{"n":4,"section":"Bagian A: Gaya Belajar (VAK)","text":"Ananda paling mudah merasa bosan atau gelisah di rumah apabila...","opts":["Tidak ada tontonan atau gambar yang menarik untuk dilihat.","Suasana rumah terlalu sepi tanpa suara atau musik.","Harus duduk diam di satu tempat dalam waktu yang lama."],"type":"radio"},{"n":5,"section":"Bagian B: Minat & Preferensi Aktivitas","text":"Mainan atau kegiatan apa yang paling sering dipilih ananda saat waktu luang?","opts":["Menggambar, mewarnai, atau menyusun balok/puzzle.","Bernyanyi, mendengarkan musik, atau mendengarkan dongeng.","Bermain bola, berlari, bersepeda, atau membuat kerajinan dari plastisin/kertas.","Menghitung benda, mengelompokkan mainan, atau bermain tebak-tebakan."],"type":"radio"},{"n":6,"section":"Bagian B: Minat & Preferensi Aktivitas","text":"Topik atau hal apa yang paling sering ditanyakan ananda karena rasa ingin tahunya?","opts":["Alam, hewan, dan tumbuhan.","Angka, cara kerja benda, atau permainan logika.","Cerita tentang tokoh, keluarga, atau teman-temannya.","Lagu, tarian, atau karya seni."],"type":"radio"},{"n":7,"section":"Bagian C: Kesiapan Sosial-Emosional & Dukungan Rumah","text":"Bagaimana sikap ananda saat bertemu dengan teman baru atau berada di lingkungan baru?","opts":["Langsung akrab dan aktif mengajak bermain.","Butuh waktu mengamati dulu sebelum mau bergabung.","Cenderung pemalu dan lebih suka ditemani orang yang sudah dikenal."],"type":"radio"},{"n":8,"section":"Bagian C: Kesiapan Sosial-Emosional & Dukungan Rumah","text":"Jika mengalami kesulitan saat mengerjakan tugas, reaksi ananda biasanya...","opts":["Langsung bertanya dan meminta bantuan.","Mencoba sendiri dulu sampai berhasil.","Mudah menyerah, diam, atau kesal/menangis."],"type":"radio"},{"n":9,"section":"Bagian C: Kesiapan Sosial-Emosional & Dukungan Rumah","text":"Siapa yang paling sering mendampingi ananda belajar atau mengulang pelajaran di rumah?","opts":["Ibu / Ayah secara rutin setiap hari.","Kakak / Anggota keluarga lain (Kakek/Nenek/Tante).","Guru les / Bimbingan belajar.","Jarang didampingi karena kesibukan orang tua."],"type":"radio"},{"n":10,"section":"Bagian C: Kesiapan Sosial-Emosional & Dukungan Rumah","text":"Catatan khusus dari Orang Tua (misal: alergi, kondisi kesehatan, atau hal yang membuat anak takut/tidak nyaman):","opts":[],"type":"textarea","placeholder":"Tulis catatan khusus di sini. Boleh dikosongkan."}];
 var QBC = [{"n":1,"section":"Bagian A: Gaya Belajar (VAK)","text":"Kalau guru sedang menjelaskan pelajaran baru di depan kelas, aku paling mudah paham kalau...","opts":["Guru menulis di papan tulis, memakai gambar, atau memutar video.","Guru menjelaskan dengan suara yang jelas dan bercerita.","Guru mengajak praktik langsung, percobaan, atau bermain peran."],"type":"radio"},{"n":2,"section":"Bagian A: Gaya Belajar (VAK)","text":"Saat aku harus menghafal sesuatu (misalnya perkalian, doa, atau puisi), caraku adalah...","opts":["Membacanya berulang-ulang sambil membayangkan tulisannya.","Mengucapkannya dengan suara keras atau dibuat seperti lagu.","Menghafal sambil berjalan-jalan, mengetuk meja, atau menulisnya berulang kali."],"type":"radio"},{"n":3,"section":"Bagian A: Gaya Belajar (VAK)","text":"Kalau aku mendapat mainan atau alat baru yang harus dirakit, aku akan...","opts":["Melihat buku petunjuk dan gambarnya terlebih dahulu.","Bertanya kepada orang lain bagaimana cara memasangnya.","Langsung mencoba memasang bagian-bagiannya tanpa melihat petunjuk."],"type":"radio"},{"n":4,"section":"Bagian A: Gaya Belajar (VAK)","text":"Saat waktu istirahat atau di rumah, aku paling suka...","opts":["Membaca komik/buku bergambar, menggambar, atau menonton video.","Mendengarkan musik, bernyanyi, atau mengobrol dengan teman.","Berolahraga, membuat prakarya, atau bermain di luar ruangan."],"type":"radio"},{"n":5,"section":"Bagian A: Gaya Belajar (VAK)","text":"Hal yang paling mengganggu konsentrasiku saat sedang belajar adalah...","opts":["Meja yang berantakan atau tulisan yang tidak rapi.","Suara berisik atau teman yang mengobrol di dekatku.","Harus duduk diam terlalu lama tanpa boleh bergerak."],"type":"radio"},{"n":6,"section":"Bagian B: Minat & Bakat","text":"Kegiatan ekstrakurikuler atau hobi apa yang paling kamu sukai? (Boleh pilih lebih dari satu)","opts":["Seni rupa (menggambar, melukis, desain).","Seni musik atau tari (menyanyi, main alat musik, menari).","Olahraga atau bela diri (futsal, renang, pencak silat, dll.).","Sains, komputer, atau berhitung (eksperimen, coding, catur).","Bahasa dan sastra (menulis cerita, membaca puisi, pidato)."],"type":"checkbox"},{"n":7,"section":"Bagian B: Minat & Bakat","text":"Jika diberi tugas kelompok untuk membuat karya akhir pelajaran, aku paling bersemangat jika diminta membuat...","opts":["Poster, komik, peta pikiran (mind map), atau presentasi bergambar.","Rekaman suara, lagu, presentasi lisan, atau wawancara.","Maket, model 3D, drama, atau demonstrasi praktik.","Laporan tertulis atau tabel hasil pengamatan."],"type":"radio"},{"n":8,"section":"Bagian B: Minat & Bakat","text":"Pelajaran apa yang paling kamu tunggu-tunggu di sekolah?","opts":[],"type":"text","placeholder":"Tulis pelajaran yang paling ditunggu-tunggu. Boleh dikosongkan."},{"n":9,"section":"Bagian B: Minat & Bakat","text":"Pelajaran apa yang menurutmu paling sulit?","opts":[],"type":"text","placeholder":"Tulis pelajaran yang paling sulit. Boleh dikosongkan."},{"n":10,"section":"Bagian C: Sosial-Emosional & Lingkungan Belajar","text":"Saat mengerjakan tugas di kelas, aku lebih nyaman jika...","opts":["Mengerjakan sendiri dengan tenang.","Bekerja berdua dengan teman sebangku.","Bekerja dalam kelompok besar (4-5 orang)."],"type":"radio"},{"n":11,"section":"Bagian C: Sosial-Emosional & Lingkungan Belajar","text":"Bagaimana perasaanmu saat diminta maju ke depan kelas untuk menjawab soal atau bercerita?","opts":["Sangat senang dan percaya diri.","Biasa saja, mau maju kalau ditunjuk guru.","Deg-degan, malu, atau takut salah."],"type":"radio"},{"n":12,"section":"Bagian C: Sosial-Emosional & Lingkungan Belajar","text":"Di rumah, kapan waktu yang paling sering kamu gunakan untuk belajar atau mengerjakan PR?","opts":["Sore hari sepulang sekolah.","Malam hari setelah makan malam/mengaji.","Hanya belajar jika besok ada ulangan atau PR."],"type":"radio"},{"n":13,"section":"Bagian C: Sosial-Emosional & Lingkungan Belajar","text":"Jika kamu sedang sedih, marah, atau kesulitan memahami pelajaran di sekolah, apa yang biasanya kamu lakukan?","opts":["Bercerita kepada guru atau wali kelas.","Bercerita kepada teman dekat.","Diam saja dan memendamnya sendiri."],"type":"radio"},{"n":14,"section":"Bagian C: Sosial-Emosional & Lingkungan Belajar","text":"Tuliskan satu hal yang kamu harapkan dari Bapak/Ibu Guru agar belajar di kelas menjadi lebih menyenangkan:","opts":[],"type":"textarea","placeholder":"Tulis harapanmu di sini. Boleh dikosongkan."}];
 var URL_AWAL = "https://script.google.com/macros/s/AKfycbwmKepugU0_lffDV8jppRjNjk1LTPBbd2-NpwW9NEQmGh-qD-v9s8OCfQdJ23aGFHGf/exec";
+var REC_TEXT = {"Visual":{"A":["Dampingi ananda belajar dengan gambar, warna, dan peta konsep sederhana.","Ajak ananda membaca lalu menandai kata atau bagian yang penting.","Tunjukkan contoh atau video singkat sebelum ananda mencoba sendiri."],"BC":["Belajarlah dengan gambar, warna, dan peta konsep.","Baca materi lalu tandai kata atau bagian yang penting.","Lihat contoh atau video terlebih dahulu sebelum mencoba sendiri."]},"Auditori":{"A":["Dampingi ananda dengan penjelasan lisan, lalu ajak berdiskusi dan bertanya.","Ajak ananda membaca dengan suara keras agar lebih mudah diingat.","Minta ananda mengulang materi dengan bercerita kembali memakai bahasanya sendiri."],"BC":["Dengarkan penjelasan guru dengan saksama, lalu berdiskusilah dan jangan ragu bertanya.","Baca materi dengan suara keras agar lebih mudah diingat.","Ulangi materi dengan bercerita kembali memakai bahasamu sendiri."]},"Kinestetik":{"A":["Ajak ananda belajar sambil praktik langsung, bukan hanya duduk mendengarkan.","Sediakan alat peraga atau benda nyata yang bisa dipegang dan dicoba ananda.","Beri jeda gerak singkat di sela belajar agar ananda kembali fokus.","Biarkan ananda mencoba sendiri dulu sebelum diberi contoh yang panjang."],"BC":["Belajarlah sambil praktik langsung, bukan hanya duduk mendengarkan.","Pakai alat peraga atau benda nyata yang bisa kamu pegang dan coba.","Ambil jeda gerak singkat di sela belajar agar kembali fokus.","Coba sendiri dulu sebelum meminta contoh yang panjang."]},"Multimodal":{"A":["Gabungkan cara melihat, mendengar, dan praktik saat mendampingi ananda belajar.","Beri ananda pilihan cara belajar yang paling nyaman sesuai materinya.","Variasikan gambar, cerita lisan, dan kegiatan praktik secara bergantian."],"BC":["Gabungkan cara melihat, mendengar, dan praktik saat belajar.","Pilih cara belajar yang paling nyaman untukmu sesuai materinya.","Variasikan gambar, diskusi, dan praktik secara bergantian."]}};
+var MINAT_REC_TPL = {"A":"Manfaatkan minat ananda — {minat} — sebagai kekuatan saat belajar di rumah.","BC":"Manfaatkan minatmu — {minat} — sebagai kekuatan saat belajar."};
+var RECAP_DEF = {"A":[{"title":"Minat & Preferensi Aktivitas","items":[{"n":5,"label":"Kegiatan favorit saat waktu luang"},{"n":6,"label":"Hal yang paling membuat penasaran"}]},{"title":"Kesiapan & Dukungan di Rumah","items":[{"n":7,"label":"Sikap saat bertemu teman atau lingkungan baru"},{"n":8,"label":"Reaksi saat mengalami kesulitan"},{"n":9,"label":"Pendamping belajar di rumah"},{"n":10,"label":"Catatan khusus dari orang tua"}]}],"BC":[{"title":"Minat & Bakat","items":[{"n":6,"label":"Kegiatan atau hobi yang disukai"},{"n":7,"label":"Karya kelompok yang paling disemangati"},{"n":8,"label":"Pelajaran yang paling ditunggu-tunggu"},{"n":9,"label":"Pelajaran yang terasa paling sulit"}]},{"title":"Kesiapan & Lingkungan Belajar","items":[{"n":10,"label":"Kenyamanan mengerjakan tugas di kelas"},{"n":11,"label":"Perasaan saat maju ke depan kelas"},{"n":12,"label":"Waktu belajar di rumah"},{"n":13,"label":"Saat sedih, marah, atau kesulitan di sekolah"}]},{"title":"Harapan untuk Guru","items":[{"n":14,"label":"Harapan agar belajar lebih menyenangkan"}]}]};
+var hasilTerakhir = null;
 var HURUF = ['A', 'B', 'C', 'D', 'E'];
 var sheetUrl = localStorage.getItem('asesmen_sheet_url') || URL_AWAL;
 var fase = null;
@@ -299,6 +312,7 @@ function kirim() {
     answers: answersLabel,
     createdAt: waktuSekarang()
   };
+  hasilTerakhir = { fase: fase, student: nama, kelas: kelas, style: skor.style, scoreA: skor.a, scoreB: skor.b, scoreC: skor.c, answers: answers };
   var btn = el('kirimBtn');
   btn.disabled = true;
   btn.textContent = 'Mengirim...';
@@ -309,10 +323,68 @@ function kirim() {
     selesaiKirim();
   });
 }
+function soalDari(f, n) {
+  var qs = f === 'A' ? QA : QBC;
+  for (var i = 0; i < qs.length; i++) { if (qs[i].n === n) return qs[i]; }
+  return null;
+}
+function teksJawabanDari(f, n, answers) {
+  var q = soalDari(f, n);
+  if (!q) return '';
+  var v = answers[String(n)];
+  if (Array.isArray(v)) {
+    return v.map(function (x) { return q.opts[HURUF.indexOf(x)] || ''; }).filter(function (x) { return x; }).join('; ');
+  }
+  if (q.type === 'radio' || q.type === 'checkbox') {
+    return v ? (q.opts[HURUF.indexOf(v)] || '') : '';
+  }
+  return String(v || '').trim();
+}
+function gayaLabel(s) { return s === 'Multimodal' ? 'Campuran (Multimodal)' : s; }
+function daftarRekomendasi(h) {
+  var dasar = (REC_TEXT[h.style] && REC_TEXT[h.style][h.fase]) || REC_TEXT.Multimodal[h.fase];
+  var list = dasar.slice();
+  var minat = h.fase === 'A'
+    ? (teksJawabanDari('A', 5, h.answers) || teksJawabanDari('A', 6, h.answers))
+    : teksJawabanDari('BC', 6, h.answers);
+  minat = minat.replace(/.$/, '');
+  if (minat) list.push(MINAT_REC_TPL[h.fase].split('{minat}').join(minat));
+  return list.slice(0, 5);
+}
+function renderHasil(h) {
+  if (!h) { el('hasil').innerHTML = ''; return; }
+  var warna = { Visual: '#2563eb', Auditori: '#0f9d6d', Kinestetik: '#f59e0b', Multimodal: '#7c3aed' }[h.style] || '#17233a';
+  var max = h.fase === 'A' ? 4 : 5;
+  function batang(label, skor, warnaBar) {
+    var lebar = Math.round((skor / max) * 100);
+    return '<div class="skorbaris"><span class="skorlabel">' + label + '</span><span class="skortrek"><span class="skorisi" style="width:' + lebar + '%;background:' + warnaBar + '"></span></span><strong>' + skor + '</strong></div>';
+  }
+  var html = '<span class="pill pill-green">Selesai</span>'
+    + '<p class="muted" style="margin:12px 0 0;font-weight:700">Jawaban terkirim. Terima kasih.</p>'
+    + '<h2 style="margin-top:4px">Hasil Asesmen</h2>'
+    + '<p class="muted" style="margin:0">' + esc(h.student) + ' • Kelas ' + esc(h.kelas) + ' • ' + (h.fase === 'A' ? 'Fase A' : 'Fase B &amp; C') + '</p>'
+    + '<div class="hasilgaya" style="background:' + warna + '1a"><div class="muted" style="font-size:13px;font-weight:700">Gaya belajar dominan</div><div class="gayanama" style="color:' + warna + '">' + esc(gayaLabel(h.style)) + '</div></div>'
+    + '<h3 style="margin-top:22px">Skor Gaya Belajar</h3>'
+    + batang('Visual', h.scoreA, '#2563eb') + batang('Auditori', h.scoreB, '#0f9d6d') + batang('Kinestetik', h.scoreC, '#f59e0b');
+  (RECAP_DEF[h.fase] || []).forEach(function (grup) {
+    var rows = '';
+    grup.items.forEach(function (it) {
+      var v = teksJawabanDari(h.fase, it.n, h.answers);
+      if (v) rows += '<div class="rekapbaris"><div class="rekaplabel">' + esc(it.label) + '</div><div>' + esc(v) + '</div></div>';
+    });
+    if (rows) html += '<h3 style="margin-top:22px">' + esc(grup.title) + '</h3>' + rows;
+  });
+  html += '<h3 style="margin-top:22px">Rekomendasi</h3><ul class="rekomendasi">'
+    + daftarRekomendasi(h).map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('')
+    + '</ul>'
+    + '<button type="button" class="btn btn-blue" style="margin-top:20px" onclick="isiLagi()">Selesai</button>';
+  el('hasil').innerHTML = html;
+}
 function selesaiKirim() {
   var btn = el('kirimBtn');
   btn.disabled = false;
   btn.textContent = 'Kirim Jawaban';
+  renderHasil(hasilTerakhir);
   el('formWrap').hidden = true;
   el('pilihFase').hidden = true;
   el('selesai').hidden = false;
