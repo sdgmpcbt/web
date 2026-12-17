@@ -35,7 +35,7 @@ Di sisi lain, konsep pameran yang dipadukan dengan lelang memberikan pengalaman 
 
 <div class="relative w-full aspect-video rounded-2xl overflow-hidden shadow-md my-5 border border-slate-200 bg-slate-900">
   <iframe class="absolute inset-0 w-full h-full"
-          src="https://storage.tally.so/private/gelar-karya-day-1.mp4?id=57OQeP&accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3T1FlUCIsImZvcm1JZCI6IkVrMFhHMiIsImlhdCI6MTc5NzQ5MTUyM30.cV-3YLiDPgahhiCedFMPh6Pum_zZZLAZj-PKmY_Ujp8&signature=2394e05c4367e51827f64a62078f16d70e0eb3c6a6031903747750b6304b1943"
+          src="https://www.youtube.com/embed/nhYapXBF1V0"
           title="Video Liputan Gelar Karya SD Global Mandiri"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
