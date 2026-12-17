@@ -43,4 +43,14 @@ Di sisi lain, konsep pameran yang dipadukan dengan lelang memberikan pengalaman 
   </iframe>
 </div>
 
+<div class="relative w-full aspect-video rounded-2xl overflow-hidden shadow-md my-5 border border-slate-200 bg-slate-900">
+  <iframe class="absolute inset-0 w-full h-full"
+          src="https://www.youtube.com/embed/ESttYze6AaA"
+          title="Video Liputan Gelar Karya SD Global Mandiri"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+  </iframe>
+</div>
+
 > "Melalui Gelar Karya ini, SD Global Mandiri berharap sinergi positif antara sekolah dan orang tua terus terjalin erat dalam mendukung tumbuh kembang serta potensi kreatif setiap siswa sejak dini."
