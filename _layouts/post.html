@@ -3,12 +3,22 @@ layout: default
 ---
 <article class="max-w-3xl mx-auto px-4 sm:px-6 pt-12">
     <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-xs">
-        <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
+        
+        <!-- 1. HEADER ARTIKEL + INDIKATOR JUMLAH TAYANGAN -->
+        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-500 mb-3">
             <span class="font-bold uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">
                 {{ page.unit | upcase }}
             </span>
             <span>{{ page.date | date: "%d %B %Y" }}</span>
+            
+            <!-- INDIKATOR VIEWS -->
+            <span class="inline-flex items-center gap-1.5 text-slate-500">
+                <i class="fa-regular fa-eye"></i>
+                <span id="post-view-count">...</span> dilihat
+            </span>
         </div>
+        <!-- BATAS HEADER & INDIKATOR VIEWS -->
+        
         <h1 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 leading-snug mb-6">
             {{ page.title }}
         </h1>
