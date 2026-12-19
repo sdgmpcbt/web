@@ -18,7 +18,7 @@ layout: default
             </span>
         </div>
         <!-- BATAS HEADER & INDIKATOR VIEWS -->
-        
+
         <h1 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 leading-snug mb-6">
             {{ page.title }}
         </h1>
@@ -35,7 +35,7 @@ layout: default
         </div>
         
         <!-- ======================================================= -->
-        <!-- LETAKKAN DI SINI: TOMBOL KEMBALI + TOMBOL SHARE BERITA  -->
+        <!-- TOMBOL KEMBALI + TOMBOL SHARE BERITA                    -->
         <!-- ======================================================= -->
         <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <a href="{{ '/' | relative_url }}" class="text-xs font-bold text-amber-600 hover:underline">
@@ -86,7 +86,7 @@ layout: default
         </script>
         <!-- BATAS TOMBOL BAGIKAN -->
 
-        <!-- SISIPKAN KOLOM KOMENTAR COMMENTBOX.IO DI SINI -->
+        <!-- KOLOM KOMENTAR COMMENTBOX.IO -->
         <div class="mt-8 pt-8 border-t border-slate-200">
             <h3 class="font-heading font-bold text-lg text-slate-900 mb-4">Komentar &amp; Tanggapan</h3>
             <div class="commentbox"></div>
@@ -99,3 +99,27 @@ layout: default
         
     </div>
 </article>
+
+<!-- 2. SCRIPT PENGHITUNG TAYANGAN (COUNTERAPI) -->
+<script>
+    (function() {
+        const namespace = 'globalmandiripatrol-sch-id';
+        const key = '{{ page.url | slugify }}' || 'beranda';
+        const countEl = document.getElementById('post-view-count');
+
+        if (!countEl) return;
+
+        fetch(`https://api.counterapi.dev/v1/${namespace}/${key}/up`)
+            .then(res => res.json())
+            .then(data => {
+                if (data && typeof data.count === 'number') {
+                    countEl.textContent = data.count.toLocaleString('id-ID');
+                } else {
+                    countEl.textContent = '1';
+                }
+            })
+            .catch(() => {
+                countEl.textContent = '-';
+            });
+    })();
+</script>
