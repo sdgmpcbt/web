@@ -191,5 +191,28 @@
             <p>&copy; 2026 {{ site.title }}. Powered by Jekyll & GitHub Pages.</p>
         </div>
     </footer>
+
+    <!-- TOMBOL MELAYANG LOMPAT KE ATAS & KE BAWAH -->
+    <div class="fixed bottom-5 right-4 sm:right-6 z-50 flex flex-col gap-2">
+        <!-- Lompat ke Atas -->
+        <button type="button"
+            onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            title="Lompat ke atas"
+            aria-label="Lompat ke atas"
+            class="w-10 h-10 rounded-full bg-white/95 hover:bg-amber-500 text-slate-700 hover:text-white border border-slate-200 shadow-md flex items-center justify-center transition">
+        <i class="fa-solid fa-chevron-up text-sm"></i>
+        </button>
+
+        <!-- Lompat ke Bawah -->
+        <button type="button"
+            onclick="window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' })"
+            title="Lompat ke bawah"
+            aria-label="Lompat ke bawah"
+            class="w-10 h-10 rounded-full bg-white/95 hover:bg-amber-500 text-slate-700 hover:text-white border border-slate-200 shadow-md flex items-center justify-center transition">
+        <i class="fa-solid fa-chevron-down text-sm"></i>
+        </button>
+    </div>
+<!-- BATAS TOMBOL LOMPAT -->
+    
 </body>
 </html>
