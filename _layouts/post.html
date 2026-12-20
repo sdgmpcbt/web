@@ -100,26 +100,29 @@ layout: default
     </div>
 </article>
 
-<!-- 2. SCRIPT PENGHITUNG TAYANGAN (COUNTERAPI) -->
+<!-- SCRIPT PENGHITUNG TAYANGAN (ABACUS) -->
 <script>
     (function() {
-        const namespace = 'globalmandiripatrol-sch-id';
-        const key = '{{ page.url | slugify }}' || 'beranda';
+        const namespace = 'globalmandiripatrol.sch.id';
+        const rawKey = '{{ page.url | slugify }}' || 'beranda';
+        const key = rawKey.substring(0, 50);
         const countEl = document.getElementById('post-view-count');
 
         if (!countEl) return;
 
-        fetch(`https://api.counterapi.dev/v1/${namespace}/${key}/up`)
-            .then(res => res.json())
-            .then(data => {
-                if (data && typeof data.count === 'number') {
-                    countEl.textContent = data.count.toLocaleString('id-ID');
-                } else {
-                    countEl.textContent = '1';
-                }
-            })
-            .catch(() => {
+        fetch(`https://abacus.jasoncameron.dev/hit/${namespace}/${key}`, {
+            cache: 'no-store'
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data && typeof data.value === 'number') {
+                countEl.textContent = data.value.toLocaleString('id-ID');
+            } else {
                 countEl.textContent = '-';
-            });
+            }
+        })
+        .catch(() => {
+            countEl.textContent = '-';
+        });
     })();
 </script>
