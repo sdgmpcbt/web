@@ -3,7 +3,7 @@ layout: post
 unit: "sd"
 title: "Lebih dari Sekadar Angka: Sinergi Hangat Orang Tua dan Guru dalam Pengambilan Rapor Semester Ganjil 2026/2027 SD Global Mandiri Patrol"
 date: 2026-12-22 13:30:00 +0700
-image: "/assets/images/berita/rapor-ganjil-2026-poster.jpg"
+image: "/assets/images/rapor-ganjil-2026-poster.png"
 summary: "SD Global Mandiri Patrol menggelar pengambilan rapor Semester Ganjil 2026/2027 bersama orang tua/wali murid di ruang kelas masing-masing, menjadi momentum refleksi dan kolaborasi pendidikan."
 ---
 
@@ -15,11 +15,11 @@ Suasana hangat dan penuh antusiasme itulah yang terasa pada **Selasa, 22 Desembe
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-1.jpg" alt="Suasana ruang kelas saat pengambilan rapor" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-1.jpeg" alt="Suasana ruang kelas saat pengambilan rapor" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Orang tua/wali murid berdiskusi langsung dengan wali kelas di ruang kelas masing-masing.</p>
     </div>
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-2.jpg" alt="Konsultasi perkembangan belajar siswa" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-2.jpeg" alt="Konsultasi perkembangan belajar siswa" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Sesi konsultasi mendalam membahas potensi, karakter, dan kebiasaan belajar ananda.</p>
     </div>
 </div>
@@ -32,16 +32,16 @@ Momen ini menjadi ruang penting untuk menyamakan langkah antara sekolah dan ruma
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-3.jpg" alt="Penyerahan buku rapor peserta didik" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-3.jpeg" alt="Penyerahan buku rapor peserta didik" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Penyerahan laporan hasil belajar Semester Ganjil 2026/2027 dengan penuh kehangatan.</p>
     </div>
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-4.jpg" alt="Pameran kecil hasil karya siswa di kelas" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-4.jpeg" alt="Pameran kecil hasil karya siswa di kelas" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Ragam catatan dan hasil belajar siswa yang menjadi bukti nyata proses selama satu semester.</p>
     </div>
 </div>
 
-### Sentuhan Edukasi: 3 Cara Bijak Mendampingi Anak Membaca Rapor
+### 3 Cara Bijak Mendampingi Anak Membaca Rapor
 
 Agar momen pembagian rapor hari ini menjadi pemicu semangat—bukan sumber kecemasan—bagi putra-putri kita di rumah, ada tiga hal sederhana yang dapat dilakukan bersama:
 
@@ -51,11 +51,11 @@ Agar momen pembagian rapor hari ini menjadi pemicu semangat—bukan sumber kecem
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-5.jpg" alt="Kebersamaan guru dan wali murid SD Global Mandiri Patrol" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-5.jpeg" alt="Kebersamaan guru dan wali murid SD Global Mandiri Patrol" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Antusiasme dan kehangatan orang tua saat menghadiri agenda akhir semester.</p>
     </div>
     <div>
-        <img src="/assets/images/berita/rapor-ganjil-2026-6.jpg" alt="Penutupan kegiatan pengambilan rapor" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
+        <img src="/assets/images/rapor-ganjil-2026-6.jpeg" alt="Penutupan kegiatan pengambilan rapor" class="w-full h-56 object-cover rounded-xl border border-slate-200 m-0">
         <p class="text-xs text-slate-500 text-center mt-1.5 italic">Sinergi erat antara guru dan orang tua demi masa depan peserta didik yang gemilang.</p>
     </div>
 </div>
