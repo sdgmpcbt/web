@@ -47,7 +47,7 @@ tk:
 sd:
   kode: "sd"
   nama: "SD Global Mandiri Patrol"
-  lms_url: "https://globalmandiripatrol.sch.id/mpi/sdgmp-smartcbt"
+  lms_url: "https://globalmandiripatrol.sch.id/mpi/sdgmp-smartcbt-new"
   logo: "/assets/images/logo-unit.png"
   badge: "Unit SD"
   domain: "globalmandiripatrol.sch.id"
